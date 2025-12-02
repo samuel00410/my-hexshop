@@ -19,12 +19,12 @@
             <router-link class="nav-link" to="/">首頁</router-link>
           </li>
           <li class="nav-item">
-            <router-link class="nav-link" to="/dashboard/menu"
-              >菜單</router-link
-            >
+            <router-link class="nav-link" to="/menu">菜單</router-link>
           </li>
           <li class="nav-item">
-            <router-link class="nav-link" to="/login">商品管理</router-link>
+            <router-link class="nav-link" to="/login" target="_blank"
+              >商品管理</router-link
+            >
           </li>
         </ul>
       </div>

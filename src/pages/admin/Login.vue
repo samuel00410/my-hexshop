@@ -60,7 +60,7 @@ const signIn = async () => {
       localStorage.setItem("hexToken", token);
       localStorage.setItem("hexTokenExpired", expired.toString());
 
-      router.push("/dashboard");
+      router.push("/admin");
     }
   } catch (error) {
     console.error("登入失敗:", error);

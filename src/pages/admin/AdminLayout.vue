@@ -1,17 +1,17 @@
 <template>
   <Navbar />
-  <Toast ref="toastRef" />
   <div class="container-fluid">
     <router-view />
   </div>
+  <Toast ref="toastRef" />
 </template>
 
 <script setup lang="ts">
-import Navbar from "../components/Navbar.vue";
+import Navbar from "../../components/Navbar.vue";
 import { ref, onMounted, provide } from "vue";
 import { useRouter } from "vue-router";
 import axios from "axios";
-import Toast from "../components/Toast.vue";
+import Toast from "../../components/Toast.vue";
 
 const apiUrl = import.meta.env.VITE_API_URL;
 const router = useRouter();

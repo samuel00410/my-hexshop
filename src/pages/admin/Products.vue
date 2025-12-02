@@ -56,13 +56,17 @@
 </template>
 
 <script setup lang="ts">
-import type { Product, ProductsResponse, Tpagination } from "../types/product";
+import type {
+  Product,
+  ProductsResponse,
+  Tpagination,
+} from "../../types/product";
 import { ref, onMounted } from "vue";
 import axios from "axios";
-import ProductModal from "../components/ProductModal.vue";
-import DeleteModal from "../components/DeleteModal.vue";
-import Pagination from "../components/Pagination.vue";
-import { currencyFormat } from "../utils/format";
+import ProductModal from "../../components/ProductModal.vue";
+import DeleteModal from "../../components/DeleteModal.vue";
+import Pagination from "../../components/Pagination.vue";
+import { currencyFormat } from "../../utils/format";
 
 const isLoading = ref(false);
 const products = ref<Product[]>([]);

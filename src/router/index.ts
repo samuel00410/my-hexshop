@@ -4,25 +4,47 @@ const routes = [
   // ==== 前台 =====
   {
     path: "/",
-    name: "Home",
-    component: () => import("../pages/Home.vue"),
+    component: () => import("../pages/user/UserLayout.vue"),
+    children: [
+      {
+        path: "",
+        name: "Home",
+        component: () => import("../pages/user/Home.vue"),
+      },
+      {
+        path: "menu",
+        name: "Menu",
+        component: () => import("../pages/user/Menu.vue"),
+      },
+      {
+        path: "about",
+        name: "About",
+        component: () => import("../pages/user/About.vue"),
+      },
+    ],
   },
+
+  // 後台燈入
   {
     path: "/login",
     name: "Login",
-    component: () => import("../pages/Login.vue"),
+    component: () => import("../pages/admin/Login.vue"),
   },
-
   // ==== 後台 (Admin) =====
   {
-    path: "/dashboard",
-    name: "Dashboard",
-    component: () => import("../pages/Dashboard.vue"),
+    path: "/admin",
+    component: () => import("../pages/admin/AdminLayout.vue"),
+    meta: { requiresAuth: true }, // 之後用來判斷是否需要登入
     children: [
+      {
+        path: "/dashboard",
+        name: "Dashboard",
+        component: () => import("../pages/admin/Dashboard.vue"),
+      },
       {
         path: "products",
         name: "Products",
-        component: () => import("../pages/Products.vue"),
+        component: () => import("../pages/admin/Products.vue"),
       },
     ],
   },

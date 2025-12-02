@@ -1,7 +1,7 @@
 <template>
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container-fluid">
-      <router-link class="navbar-brand" to="/">還沒想好Logo</router-link>
+      <router-link class="navbar-brand" to="#">還沒想好Logo</router-link>
       <button
         class="navbar-toggler"
         type="button"
@@ -16,10 +16,10 @@
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <router-link class="nav-link" to="/">首頁</router-link>
+            <router-link class="nav-link" to="#">首頁</router-link>
           </li>
           <li class="nav-item">
-            <router-link class="nav-link" to="/dashboard/products"
+            <router-link class="nav-link" to="/admin/products"
               >產品</router-link
             >
           </li>
