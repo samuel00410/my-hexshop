@@ -1,0 +1,17 @@
+src/
+ └─ assets/
+     ├─ scss/
+     │    ├─ helpers/
+     │    │    └─ _variables.scss
+     │    └─ all.scss  ← 主要樣式的入口
+     └─ main.ts
+└─ utils/
+     └─ formatDate.ts ← 格式化相關工具（日期、金額）
+     └─ request.ts    ← 封裝 axios 請求
+└─ components/
+        └─ Navbar.vue  (給商品管理用)
+        └─ UserNavbar.vue  (用戶端導航列)
+        └─ Toast.vue   
+        └─ Pagination.vue
+        └─ DeleteModal.vue
+        └─ ProductModal.vue
